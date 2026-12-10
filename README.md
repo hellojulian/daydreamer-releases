@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hellojulian/daydreamer-site/main/assets/daydreamer-hero.webp" alt="Daydreamer visual travel itinerary featuring São Paulo" width="100%">
+<img src="readme-images/hero-rounded.svg" alt="Daydreamer visual travel itinerary featuring São Paulo" width="100%">
 
 # Daydreamer
 
